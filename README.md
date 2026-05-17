@@ -312,7 +312,4 @@ arg (see [config.py](src/memory_agent/config.py) → `enable_llm_safety`).
 
 
 ## Demo
-
-See [DEMO.md](DEMO.md) for a guided walkthrough of the Streamlit UI — establishing preferences, facts, decisions, and recipes in one session, then opening a new session against the same SQLite file to watch them be recalled.
-
-Launch with `make ui`.
+https://drive.google.com/file/d/1260n-11zdvmpgw-qQD0uBYmGsR23BDrv/view?usp=sharing
