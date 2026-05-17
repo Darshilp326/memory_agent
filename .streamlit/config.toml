@@ -1,0 +1,12 @@
+# Disable Streamlit's source-file watcher: it tries to introspect every
+# imported submodule of `transformers` and chokes on lazy imports that
+# require torchvision. The watcher also isn't useful for a demo.
+[server]
+fileWatcherType = "none"
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
